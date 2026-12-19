@@ -2,6 +2,7 @@ package com.rfandango.haku_x.data
 
 import android.content.Context
 import android.util.Log
+import com.rfandango.haku_x.data.hdd.HddStore
 import java.io.File
 import java.security.MessageDigest
 
@@ -16,7 +17,7 @@ import java.security.MessageDigest
  * made for the game.
  */
 class SaveStateStore(context: Context, gameKey: String, discUri: String? = null) {
-  private val root = File(context.filesDir, "native/states")
+  private val root = File(HddStore(context).native, "states")
   private val dir = File(root, folder(gameKey))
 
   init {

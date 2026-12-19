@@ -45,6 +45,7 @@ import com.rfandango.haku_x.data.RunSettings
 import com.rfandango.haku_x.data.SaveStateStore
 import com.rfandango.haku_x.data.XboxDisc
 import com.rfandango.haku_x.data.hdd.Dashboard
+import com.rfandango.haku_x.data.hdd.HddStore
 import com.rfandango.haku_x.input.PadRouter
 import com.rfandango.haku_x.overlay.OverlayEditorBar
 import com.rfandango.haku_x.ui.theme.AppTheme
@@ -196,7 +197,7 @@ class NativeCoreActivity : SDLActivity(), InputManager.InputDeviceListener {
   }
 
   /** The emulated hard disk's folder (the core's <hdd>). */
-  private fun hddDir() = File(filesDir, "native/hdd")
+  private fun hddDir() = HddStore(this).root
 
   /** The game from its start again, in a new core process (RelaunchActivity, no frame held). */
   private fun restartGame() {

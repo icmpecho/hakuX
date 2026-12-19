@@ -27,7 +27,7 @@ android {
   ndkVersion = "29.0.14206865"
 
   defaultConfig {
-    applicationId = "com.rfandango.haku_x"
+    applicationId = "com.icmpecho.haku_x"
     minSdk = 28
     targetSdk = 36
 
@@ -57,7 +57,7 @@ android {
   buildTypes {
     debug {
       applicationIdSuffix = ".debug"
-      resValue("string", "app_name", "hakuX Debug")
+      resValue("string", "app_name", "hakuX (icmpecho) Debug")
       ndk {
         debugSymbolLevel = "NONE"
       }
@@ -74,7 +74,7 @@ android {
       )
     }
     release {
-      resValue("string", "app_name", "hakuX")
+      resValue("string", "app_name", "hakuX (icmpecho)")
       isMinifyEnabled = true
       proguardFiles(
         getDefaultProguardFile("proguard-android-optimize.txt"),

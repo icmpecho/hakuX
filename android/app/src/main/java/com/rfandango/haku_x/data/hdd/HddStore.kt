@@ -15,7 +15,7 @@ import java.nio.ByteOrder
  * cache drives (X, Y, Z) and the savestates.
  */
 class HddStore(context: Context) {
-  val native = File(context.filesDir, "native")
+  val native = File(checkNotNull(context.getExternalFilesDir(null)), "native").apply { mkdirs() }
   val root = File(native, "hdd")
   private val states = File(native, "states")
 

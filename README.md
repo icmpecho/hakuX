@@ -1,5 +1,7 @@
 # hakuX
 
+This fork changes where hakuX stores saves so compatible apps can sync them directly without manual exports or imports.
+
 hakuX runs original Xbox games on Android (arm64), tuned for Adreno GPUs.
 
 Its core runs the game's x86 code on a JIT (a FEX fork) under a
